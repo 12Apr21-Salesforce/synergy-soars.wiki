@@ -38,3 +38,7 @@ Brett Spokes
 Have created the basic layout for the Entity Relation Diagram;
 Will create the Object and Fields and Relations in a playground;
 Will try to implement security and access on Friday.
+
+Chance Leonard
+  * Mostly complete ERD
+  * Opened a playground
