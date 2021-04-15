@@ -13,9 +13,10 @@ Changjin Park
 
 
 Tyler Curry-Wong
--Finished up the ERD/clean up relationships
--Plans by the end of the week:
-   -creating a playground
-   -work on security
+* Finished up the ERD/clean up relationships
+* Plans by the end of the week:
+   * creating a playground
+   * work on security
+
 Josue Cisneros
 
