@@ -6,7 +6,9 @@ Haoran Cheng
 * To do(will be done before Friday): security set
 
 Bilal Norelden
-
+- Done:  ERD, playground
+- in progress:  relationship, creating the objects
+- To do: security set
 
 Shivam Patel
 * Has a semi-completed ERD diagram showing relationships among objects on a bank company
