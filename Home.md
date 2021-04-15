@@ -9,7 +9,9 @@ Bilal Norelden
 
 
 Shivam Patel
-
+* Has a semi-completed ERD diagram showing relationships among objects on a bank company
+* Looking to begin building the objects and fields in playground by today
+* By Friday looking to start or possibly complete securities
 
 Changjin Park
 
@@ -21,14 +23,14 @@ Tyler Curry-Wong
    * work on security
 
 Josue Cisneros
-* Things done:
-  * ERD
-* Things Working on/Need to do:
-  * Set up playground
-  * Set up objects
-  * Set up fields
-  * Set up relationships
-  * Set up Security
+Things done:
+ERD
+Things Working on/Need to do:
+Set up playground
+Set up objects
+Set up fields
+Set up relationships
+Set up Security
 
 Brett Spokes
 Have created the basic layout for the Entity Relation Diagram;
