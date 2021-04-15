@@ -1,7 +1,6 @@
 4/15 Daily Standup
 
 Haoran Cheng
-
 Done: ERD, create objects, implements user interface
 in progress(will do today):  modify the relationship between objects
 To do(will be done before Friday): security set
