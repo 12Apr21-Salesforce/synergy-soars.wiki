@@ -21,4 +21,11 @@ Tyler Curry-Wong
    * work on security
 
 Josue Cisneros
-
+Things done:
+ERD
+Things Working on/Need to do:
+Set up playground
+Set up objects
+Set up fields
+Set up relationships
+Set up Security
