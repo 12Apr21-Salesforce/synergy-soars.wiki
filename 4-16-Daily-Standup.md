@@ -20,6 +20,16 @@ Tyler Curry-Wong
    * Create the hierarchy and security
 
 Josue Cisneros
+* Things done:
+  * ERD
+  * Made Org
+*Things Working on/Need to do:
+  * Set up playground
+  * Set up objects
+  * Set up fields
+  * Set up relationships
+  * Set up Security
+  * Make Kanban Board
 
 
 Brett Spokes
