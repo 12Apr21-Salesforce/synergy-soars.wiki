@@ -24,14 +24,14 @@ Tyler Curry-Wong
    * work on security
 
 Josue Cisneros
-Things done:
-* ERD/n
-Things Working on/Need to do:
-* Set up playground
-* Set up objects
-* Set up fields
-* Set up relationships
-* Set up Security
+* Things done:
+  * ERD
+*Things Working on/Need to do:
+  * Set up playground
+  * Set up objects
+  * Set up fields
+  * Set up relationships
+  * Set up Security
 
 Brett Spokes
 Have created the basic layout for the Entity Relation Diagram;
