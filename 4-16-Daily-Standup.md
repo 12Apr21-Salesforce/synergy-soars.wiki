@@ -8,7 +8,9 @@ Bilal Norelden
 - To do: security set
 
 Shivam Patel
-
+* Still working on getting securities established for my bank as well as begin creating the playground
+* Kanban board was created and ERD is up-to-date
+* Completed several trailhead badges in Ben's lunch trailmix
 
 Changjin Park
 
