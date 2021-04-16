@@ -25,13 +25,13 @@ Tyler Curry-Wong
 
 Josue Cisneros
 Things done:
-ERD
+* ERD
 Things Working on/Need to do:
-Set up playground
-Set up objects
-Set up fields
-Set up relationships
-Set up Security
+* Set up playground
+* Set up objects
+* Set up fields
+* Set up relationships
+* Set up Security
 
 Brett Spokes
 Have created the basic layout for the Entity Relation Diagram;
