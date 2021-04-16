@@ -25,7 +25,7 @@ Tyler Curry-Wong
 
 Josue Cisneros
 Things done:
-* ERD
+* ERD/n
 Things Working on/Need to do:
 * Set up playground
 * Set up objects
