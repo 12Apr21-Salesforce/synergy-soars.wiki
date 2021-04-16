@@ -35,7 +35,8 @@ Josue Cisneros
 
 
 Brett Spokes
-
+* Created the playground Org and created the objects, and their relations and fields in it; 
+* Will work on adding the proper security to make sure objects and/or fields are only visible to the proper users. 
 
 Chance Leonard
  
