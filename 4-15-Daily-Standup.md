@@ -1,4 +1,3 @@
-4/15 Daily Standup
 
 Haoran Cheng
 * Done: ERD, create objects, implements user interface
